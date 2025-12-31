@@ -1,0 +1,39 @@
+/**app.wxss**/
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+button {
+  width: 200rpx;
+  height: 70rpx;
+  line-height: 70rpx;
+  background: radial-gradient(
+    circle at 50% 20%,
+    #ffffff 0%,
+    var(--bg) 60%,
+    #e9e2c7 100%
+  );
+  color: #333;
+  border-radius: 35rpx;
+  margin: 20rpx auto 0;
+  font-size: 28rpx;
+  padding: 0;
+  border: 1px solid #999;
+  box-shadow: 0 4rpx 8rpx rgba(0, 0, 0, 0.1);
+}
+
+page {
+  background: #f5f1dc;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  font-family: "Noto Serif SC", "Songti SC", "STSong", serif;
+
+  /* 主题颜色 */
+  --brand-blue: #2f537a;
+  --brand-red: #b04a55;
+  --bg: #f5f1dc;
+}

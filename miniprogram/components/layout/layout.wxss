@@ -1,0 +1,40 @@
+.layout {
+  min-height: 100vh;
+  background: var(--bg);
+  display: flex;
+  flex-direction: column;
+}
+
+.decor {
+  width: 100%;
+}
+
+.decor-bottom {
+  margin-top: auto;
+}
+
+.layout-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24rpx 32rpx;
+}
+
+.logo {
+  width: 36rpx;
+  height: 80rpx;
+  margin-right: 16rpx;
+}
+
+.layout-title {
+  font-size: 44rpx;
+  font-weight: 600;
+  color: #1b1b1b;
+  font-family: "NotoSerifSC", "Sonti SC", "STSong", serif;
+  letter-spacing: 4rpx;
+  text-shadow: 2rpx 2rpx 4rpx rgba(0, 0, 0, 0.1);
+}
+
+.layout-body {
+  padding: 24rpx 32rpx 48rpx;
+}

@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "基础能力",
+  "usingComponents": {
+    "page-layout": "/components/layout/layout"
+  }
+}

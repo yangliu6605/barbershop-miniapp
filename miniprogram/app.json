@@ -1,0 +1,14 @@
+{
+  "pages": ["pages/index/index", "pages/mine/mine"],
+  "window": {
+    "backgroundColor": "#f5f1dc",
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#f5f1dc",
+    "navigationBarTitleText": "理发店预约",
+    "navigationBarTextStyle": "black",
+    "navigationStyle": "custom"
+  },
+  "sitemapLocation": "sitemap.json",
+  "style": "v2",
+  "lazyCodeLoading": "requiredComponents"
+}

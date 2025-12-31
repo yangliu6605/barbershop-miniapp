@@ -1,0 +1,14 @@
+<view class="layout" style="padding-top: {{statusBarHeight}}px;">
+  <image class="decor decor-top" src="../../images/appBar-pic.png" mode="widthFix" />
+
+  <view class="layout-header">
+    <image class="logo" src="../../images/icons/salon.svg" mode="widthFix" />
+    <text class="layout-title">Tony的美发沙龙</text>
+  </view>
+
+  <view class="layout-body">
+    <slot></slot>
+  </view>
+
+  <image class="decor decor-bottom" src="../../images/appBar-pic.png" mode="widthFix" />
+</view>

@@ -1,0 +1,64 @@
+<!--index.wxml-->
+<page-layout title="Tony的美发沙龙">
+
+  <!-- 公告区域 -->
+  <view class="announcement">
+    <view class="ann-title">公告栏</view>
+    <text class="ann-content">{{ announcement }}</text>
+  </view>
+
+  <!-- 预约表单 -->
+  <view class="appointment-form">
+    <view class="form-row">
+      <view class="form-item">
+        <text class="label">预约时间</text>
+        <picker class="picker" mode="date" value="{{date}}" bindchange="onDateChange">
+          <view class="input-like">{{date || '选择日期'}}</view>
+        </picker>
+        <picker class="picker" mode="time" value="{{time}}" bindchange="onTimeChange">
+          <view class="input-like">{{time || '选择时间'}}</view>
+        </picker>
+      </view>
+      <view class="form-item">
+        <text class="label">选择项目</text>
+        <picker class="picker" range="{{services}}" range-key="name" value="{{serviceIndex}}" bindchange="onServiceChange">
+          <view class="input-like">{{services[serviceIndex] ? services[serviceIndex].name : '请选择'}}</view>
+        </picker>
+      </view>
+    </view>
+    <view class="form-row">
+      <view class="form-item">
+        <text class="label">姓名</text>
+        <input class="input" placeholder="请输入" bindinput="onNameInput" value="{{ customerName }}" />
+      </view>
+      <view class="form-item">
+        <text class="label">电话</text>
+        <input class="input" type="number" placeholder="请输入" bindinput="onPhoneInput" value="{{ phoneNumber }}" />
+      </view>
+    </view>
+    <view class="form-row">
+    <button class="button" bindtap="onSubmit" loading="{{loading}}">提交</button>
+    <button class="button" bindtap="goMine">查看预约</button>
+    </view>
+  </view>
+
+  <!-- 项目价格 -->
+  <view class="price-card">
+    <view class="price-title">
+      <image src="../../images/icons/scissors.svg" class="price-icon" />
+      <text>项目价格</text>
+    </view>
+    <view class="price-list">
+      <view class="price-item" wx:for="{{services}}" wx:key="_id">
+        <text class="service-name">{{item.name}}</text>
+        <text class="service-price">{{item.price}}元</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 门店地址 -->
+  <view class="address-footer">
+    <text>门店地址：武汉市江汉区江汉路8号</text>
+  </view>
+
+</page-layout>
