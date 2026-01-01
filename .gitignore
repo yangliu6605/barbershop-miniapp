@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# Node dependencies
+node_modules/
+cloudfunctions/*/node_modules/
+
+# 构建/临时
+miniprogram/.idea/
+miniprogram/.vscode/
+cloudfunctions/*/.vscode/
+cloudfunctions/*/.idea/
+npm-debug.log*
+yarn-error.log*
+pnpm-lock.yaml
